@@ -1,0 +1,19 @@
+{
+  "name": "docker-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Docker를 처음부터 실무 수준까지 마스터하는 학습 위키",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs --host 0.0.0.0 --port 5185",
+    "build": "vitepress build docs",
+    "fix:frontmatter": "node scripts/fix-frontmatter.mjs",
+    "preview": "vitepress preview docs --host 0.0.0.0 --port 5185"
+  },
+  "devDependencies": {
+    "mermaid": "12.1.0",
+    "typescript": "5.6.3",
+    "vitepress": "1.6.3",
+    "vue": "3.5.13"
+  }
+}

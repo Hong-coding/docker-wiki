@@ -1,0 +1,7 @@
+services:
+  docker-wiki:
+    build: .
+    container_name: docker-wiki
+    ports:
+      - "8095:80"
+    restart: unless-stopped
